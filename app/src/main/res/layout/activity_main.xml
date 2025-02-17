@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+
+    android:background="@drawable/bg2"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Digital Tasbih"
+            android:textSize="52dp"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="#A7BEAE"
+            android:padding="10dp"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <TextView
+            android:id="@+id/displayCount"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:text="0000"
+            android:textSize="100dp"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="#B85042"
+            android:layout_marginTop="40dp"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="150dp"
+        >
+        <Button
+            android:id="@+id/addOnClick"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add One"
+            android:textSize="55dp"
+            android:backgroundTint="#408EC6"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:layout_marginTop="20dp"
+        >
+        <Button
+            android:id="@+id/subOnClick"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="Sub One"
+            android:textSize="30dp"
+            android:layout_weight="1"
+            android:backgroundTint="#408EC6"
+            />
+        <Button
+            android:id="@+id/resetOnClick"
+            android:layout_width="match_parent"
+            android:layout_height="fill_parent"
+            android:text="Reset"
+            android:textSize="25dp"
+            android:layout_weight="2"
+            android:backgroundTint="#ff665b"
+            />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:weightSum="3"
+        android:layout_marginTop="30dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            >
+            <Button
+                android:id="@+id/duaActivity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dua"
+                android:textSize="30dp"
+                android:layout_weight="1"
+                android:backgroundTint="#A7BEAE"
+                />
+            <Button
+                android:id="@+id/quranActivity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quran"
+                android:textSize="25dp"
+                android:layout_weight="2"
+                android:backgroundTint="#A7BEAE"
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            >
+            <Button
+                android:id="@+id/salatTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Salat Time"
+                android:textSize="30dp"
+                android:layout_weight="1"
+                android:backgroundTint="#A7BEAE"
+                />
+            <Button
+                android:id="@+id/qiblah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Qibla"
+                android:textSize="28dp"
+                android:layout_weight="2"
+                android:backgroundTint="#A7BEAE"
+                />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+
+
+</LinearLayout>
